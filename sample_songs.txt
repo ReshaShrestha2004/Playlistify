@@ -1,0 +1,51 @@
+Shake It Off|Taylor Swift|1989|219|Pop|2014
+Bohemian Rhapsody|Queen|A Night at the Opera|355|Rock|1975
+Billie Jean|Michael Jackson|Thriller|294|Pop|1983
+Smells Like Teen Spirit|Nirvana|Nevermind|301|Grunge|1991
+Hotel California|Eagles|Hotel California|391|Rock|1976
+Sweet Child O' Mine|Guns N' Roses|Appetite for Destruction|356|Rock|1987
+Imagine|John Lennon|Imagine|183|Pop|1971
+Stairway to Heaven|Led Zeppelin|Led Zeppelin IV|482|Rock|1971
+Lose Yourself|Eminem|8 Mile Soundtrack|326|Hip Hop|2002
+Rolling in the Deep|Adele|21|228|Soul|2010
+Wonderwall|Oasis|(What's the Story) Morning Glory?|258|Britpop|1995
+Hey Jude|The Beatles|The Beatles 1967-1970|431|Pop|1968
+Purple Haze|Jimi Hendrix|Are You Experienced|167|Rock|1967
+Like a Rolling Stone|Bob Dylan|Highway 61 Revisited|370|Folk Rock|1965
+What's Going On|Marvin Gaye|What's Going On|233|Soul|1971
+Good Vibrations|The Beach Boys|Pet Sounds|218|Pop|1966
+Respect|Aretha Franklin|I Never Loved a Man the Way I Love You|147|Soul|1967
+Johnny B. Goode|Chuck Berry|Chuck Berry Is on Top|161|Rock and Roll|1958
+Born to Run|Bruce Springsteen|Born to Run|270|Rock|1975
+Superstition|Stevie Wonder|Talking Book|245|Funk|1972
+Anti-Hero|Taylor Swift|Midnights|200|Pop|2022
+Blank Space|Taylor Swift|1989|231|Pop|2014
+We Will Rock You|Queen|News of the World|122|Rock|1977
+Another One Bites the Dust|Queen|The Game|215|Rock|1980
+Beat It|Michael Jackson|Thriller|258|Pop|1983
+Smooth Criminal|Michael Jackson|Bad|297|Pop|1987
+Come As You Are|Nirvana|Nevermind|219|Grunge|1991
+Heart-Shaped Box|Nirvana|In Utero|281|Grunge|1993
+Take It Easy|Eagles|Eagles|212|Rock|1972
+Life in the Fast Lane|Eagles|Hotel California|284|Rock|1976
+Welcome to the Jungle|Guns N' Roses|Appetite for Destruction|267|Rock|1987
+November Rain|Guns N' Roses|Use Your Illusion I|537|Rock|1991
+Working Class Hero|John Lennon|John Lennon/Plastic Ono Band|228|Pop|1970
+Instant Karma!|John Lennon|Single|187|Pop|1970
+Black Dog|Led Zeppelin|Led Zeppelin IV|297|Rock|1971
+Kashmir|Led Zeppelin|Physical Graffiti|516|Rock|1975
+The Real Slim Shady|Eminem|The Marshall Mathers LP|284|Hip Hop|2000
+Stan|Eminem|The Marshall Mathers LP|404|Hip Hop|2000
+Someone Like You|Adele|21|285|Soul|2011
+Hello|Adele|25|295|Soul|2015
+Don't Look Back in Anger|Oasis|(What's the Story) Morning Glory?|289|Britpop|1995
+Live Forever|Oasis|Definitely Maybe|276|Britpop|1994
+Come Together|The Beatles|Abbey Road|259|Pop|1969
+Yesterday|The Beatles|Help!|125|Pop|1965
+All Along the Watchtower|Jimi Hendrix|Electric Ladyland|240|Rock|1968
+Blowin' in the Wind|Bob Dylan|The Freewheelin' Bob Dylan|168|Folk Rock|1963
+I Heard It Through the Grapevine|Marvin Gaye|In the Groove|185|Soul|1968
+Chain of Fools|Aretha Franklin|Lady Soul|168|Soul|1967
+Roll Over Beethoven|Chuck Berry|After School Session|143|Rock and Roll|1956
+Thunder Road|Bruce Springsteen|Born to Run|288|Rock|1975
+Sir Duke|Stevie Wonder|Songs in the Key of Life|214|Funk|1976
